@@ -5,7 +5,7 @@ const Loading = () => {
     <div className="loading-container">
       {/* Um círculo de carregamento (spinner) */}
       <div className="spinner"></div>
-      <p className="loading-text">Buscando seu doguinho...</p>
+      <p className="loading-text">Buscando seu filme...</p>
     </div>
   );
 };
