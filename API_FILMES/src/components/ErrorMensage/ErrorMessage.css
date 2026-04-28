@@ -1,0 +1,27 @@
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 780px;
+  margin: 20px auto 0;
+  padding: 16px 18px;
+  background: rgba(255, 76, 96, 0.12);
+  border: 1px solid rgba(255, 76, 96, 0.4);
+  border-radius: 18px;
+  color: #ffcad4;
+  backdrop-filter: blur(10px);
+}
+
+.error-icon {
+  font-size: 1.3rem;
+}
+
+.error-text {
+  margin: 0;
+  font-weight: 600;
+  color: #ffe9f0;
+}
+
+.error-message strong {
+  font-weight: 700;
+}

@@ -1,0 +1,30 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.fetch-button {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, var(--accent), #c51b3b);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 16px 35px rgba(255, 76, 96, 0.2);
+}
+
+.fetch-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.fetch-button:disabled {
+  background: #555;
+  color: #ccc;
+  box-shadow: none;
+  cursor: not-allowed;
+}

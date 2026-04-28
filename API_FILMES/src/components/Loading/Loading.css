@@ -1,0 +1,30 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 36px 0;
+}
+
+.spinner {
+  width: 56px;
+  height: 56px;
+  border: 7px solid rgba(255, 255, 255, 0.12);
+  border-top: 7px solid #ff4c60;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.04);
+}
+
+.loading-text {
+  margin: 0;
+  color: #e3e8ff;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,26 @@
+.footer {
+  width: 100%;
+  padding: 1.75rem 1rem;
+  background: rgba(3, 7, 27, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #c8d1ea;
+  letter-spacing: 0.35px;
+}
+
+.footer p:first-child {
+  font-weight: 700;
+  color: #ffffff;
+}
